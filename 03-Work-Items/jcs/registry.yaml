@@ -37,3 +37,4 @@ versions:
         public_review:
           opens: 2026-11-27
           closes: 2026-12-29
+          outcome: "No comments received."
