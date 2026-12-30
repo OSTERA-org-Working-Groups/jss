@@ -9,7 +9,7 @@ versions:
     approved:
       draft: "01"
       date: 2026-11-24
-    published:
+    published: 2026-11-24
     drafts:
       - draft: "01"
         released: 2026-11-04
