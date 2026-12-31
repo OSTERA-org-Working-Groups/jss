@@ -5,7 +5,7 @@ This repository holds the work of the OSTERA JSON Signature Scheme Working Group
 * **Chair:** Bret Jordan
 * **Charter:** https://github.com/OSTERA-org-Working-Groups/jss/blob/main/01-Governance/2026-11-04-wg-jss-charter.pdf
 * **Website:** [https://wg.ostera.org/jss/](https://wg.ostera.org/jss/)
-* **Published documents:** [https://pub.ostera.org/](https://pub.ostera.org/)
+* **Published documents:** [https://wg.ostera.org/jss/publications/](https://wg.ostera.org/jss/publications/)
 
 ## Purpose and Scope
 

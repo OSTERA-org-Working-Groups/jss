@@ -39,7 +39,7 @@ See [Work Items]({{ '/work-items/' | relative_url }}) for the current status of 
 * **Chair:** {{ site.chair }}
 * **Charter:** [Read the charter]({{ site.charter_url }})
 * **Repository:** [{{ site.repo_url | remove: 'https://' }}]({{ site.repo_url }})
-* **Published documents:** [{{ site.publications_url | remove: 'https://' }}]({{ site.publications_url }})
+* **Published documents:** [{{ site.short_title }} Publications]({{ '/publications/' | relative_url }})
 
 <!-- BEGIN STANDARD TEXT -->
 
