@@ -9,7 +9,7 @@ versions:
     approved:
       draft: "01"
       date: 2026-11-24
-    published: 2026-11-24
+    published:
     drafts:
       - draft: "01"
         released: 2026-11-04
@@ -23,7 +23,7 @@ versions:
         obsoletes:
           - id: "RFC 8785"
             url: "https://www.rfc-editor.org/info/rfc8785"
-        citation: 'A. Rundgren, B. Jordan, and S. Erdtman, "JSON Canonicalization Scheme (JCS)," OSTERA, Geneva, Switzerland, OSTERA TS 1000, ver. 1.0, Nov. 24, 2026. [Online]. Available: https://pub.ostera.org/jcs/'
+        citation: 'A. Rundgren, B. Jordan, and S. Erdtman, "JSON Canonicalization Scheme (JCS)," OSTERA, Geneva, Switzerland, OSTERA TS 1000, ver. 1.0, Dec. 30, 2026. [Online]. Available: https://pub.ostera.org/jcs/'
         keywords:
           - "Canonicalization"
           - "Deterministic Serialization"
